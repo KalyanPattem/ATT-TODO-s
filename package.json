@@ -1,0 +1,8 @@
+{
+  "name": "x_snc_att_to_dos",
+  "version": "1.0.0",
+  "description": "ATT To Do's",
+  "dependencies": {
+    "@servicenow/sdk": "3.0.0"
+  }
+}
