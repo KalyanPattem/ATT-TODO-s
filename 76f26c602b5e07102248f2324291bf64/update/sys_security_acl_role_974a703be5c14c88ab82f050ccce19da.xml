@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+  <sys_security_acl_role action="INSERT_OR_UPDATE">
+    <sys_id>974a703be5c14c88ab82f050ccce19da</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_security_acl_role_974a703be5c14c88ab82f050ccce19da</sys_update_name>
+    <sys_security_acl>b92e6d9bae3c43cbbd08198738b5de97</sys_security_acl>
+    <sys_user_role name="x_snc_att_to_dos.user">5ac86b7fef7c4030aa5e02cbe8b5ef05</sys_user_role>
+  </sys_security_acl_role>
+</record_update>

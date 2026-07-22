@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_ui_form_sections form_id="d2de13c3bdb5485fbcbfb6cd6ad38353" sys_domain="global" table="x_snc_att_to_dos_todo">
+    <sys_ui_form_section action="INSERT_OR_UPDATE">
+      <position>0</position>
+      <sys_id>42f727272cfd4a9fa13c17ff6a6ac062</sys_id>
+      <sys_ui_form display_value="x_snc_att_to_dos_todo" name="x_snc_att_to_dos_todo" sys_domain="global" view="Default view">d2de13c3bdb5485fbcbfb6cd6ad38353</sys_ui_form>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_todo" sys_domain="global" view="Default view">ea600b6766354b65bcbc7c869f13fef9</sys_ui_section>
+    </sys_ui_form_section>
+    <sys_ui_form action="INSERT_OR_UPDATE">
+      <name>x_snc_att_to_dos_todo</name>
+      <roles/>
+      <sys_id>d2de13c3bdb5485fbcbfb6cd6ad38353</sys_id>
+      <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+      <sys_user/>
+      <view display_value="Default view" name="NULL">Default view</view>
+      <view_name/>
+    </sys_ui_form>
+  </sys_ui_form_sections>
+</record_update>

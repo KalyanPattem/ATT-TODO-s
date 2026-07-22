@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE">
+    <sys_id>9c233c5015f24ded8ac19ce8a3551dd0</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_security_acl_9c233c5015f24ded8ac19ce8a3551dd0</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition/>
+    <decision_type>allow</decision_type>
+    <description/>
+    <local_or_existing>Local</local_or_existing>
+    <name>x_snc_att_to_dos_todo</name>
+    <operation>write</operation>
+    <script/>
+    <security_attribute/>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>

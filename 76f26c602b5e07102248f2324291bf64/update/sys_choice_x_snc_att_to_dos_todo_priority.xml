@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+  <sys_choice_set field="priority" table="x_snc_att_to_dos_todo">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>77974a79b7a8487b88a77f1d6c9b5e81</sys_id>
+      <name>x_snc_att_to_dos_todo</name>
+      <element>priority</element>
+      <label>Critical</label>
+      <value>critical</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>4506c3a5669342efa06d46730a5aa195</sys_id>
+      <name>x_snc_att_to_dos_todo</name>
+      <element>priority</element>
+      <label>High</label>
+      <value>high</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>33a9d6e66e364eafab1ac777403c55eb</sys_id>
+      <name>x_snc_att_to_dos_todo</name>
+      <element>priority</element>
+      <label>Medium</label>
+      <value>medium</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>061fa8d6862a4ee19ad0b5ee82672498</sys_id>
+      <name>x_snc_att_to_dos_todo</name>
+      <element>priority</element>
+      <label>Low</label>
+      <value>low</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>d013e9ecd5bf484da0d2d2359f319600</sys_id>
+      <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+      <name>x_snc_att_to_dos_todo</name>
+      <element>priority</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

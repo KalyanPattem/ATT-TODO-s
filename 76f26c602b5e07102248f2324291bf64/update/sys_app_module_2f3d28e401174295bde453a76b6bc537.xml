@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_module">
+  <sys_app_module action="INSERT_OR_UPDATE">
+    <sys_id>2f3d28e401174295bde453a76b6bc537</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_app_module_2f3d28e401174295bde453a76b6bc537</sys_update_name>
+    <active>true</active>
+    <application>72c898959a3944e094d83ffa49e9da77</application>
+    <hint>Create a new to-do item</hint>
+    <link_type>NEW</link_type>
+    <name>x_snc_att_to_dos_todo</name>
+    <order>200</order>
+    <title>Create New</title>
+  </sys_app_module>
+</record_update>
