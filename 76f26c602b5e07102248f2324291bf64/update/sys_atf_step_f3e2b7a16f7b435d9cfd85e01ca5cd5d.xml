@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Create a User</display_name>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>1</order>
+        <step_config display_value="Create a User">d9bc5f21ff6033008d3f5d9ad53bf12d</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 01:46:12</sys_created_on>
+        <sys_id>f3e2b7a16f7b435d9cfd85e01ca5cd5d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create a User</sys_name>
+        <sys_package display_value="ATT To Do's" source="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ATT To Do's">76f26c602b5e07102248f2324291bf64</sys_scope>
+        <sys_update_name>sys_atf_step_f3e2b7a16f7b435d9cfd85e01ca5cd5d</sys_update_name>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 01:46:12</sys_updated_on>
+        <table/>
+        <test display_value="ATT To Dos - Create To Do Record">a3c48bb30e0d4f5d9aa3140f81226c4b</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=f3e2b7a16f7b435d9cfd85e01ca5cd5d"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>065007221f284c0d912c929c6500e0c9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>Tester</value>
+        <variable display_value="Last name">6f69fc4aff6433008d3f5d9ad53bf18c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>14b510295a004eedb012ce7c2ceeec99</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>2831a114c611228501d4ea6c309d626d</value>
+        <variable display_value="Roles">8c07aba5ff6033008d3f5d9ad53bf13b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>1b824fa26d3e4fe884b2d46f6c5fc8f7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Impersonate this user">98c44875ffa033008d3f5d9ad53bf1fa</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>b3c4b79d43ee465ab70ad7401be1e4dd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>ToDo</value>
+        <variable display_value="First name">1985e0ceff2433008d3f5d9ad53bf1ba</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>bb934084350c4cc68882f6825f2b4569</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>user_name=todo.tester.create^email=todo.tester.create@example.com^EQ</value>
+        <variable display_value="User field values">1778a7480f20101091d0f00c97767e03</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>c265dd56ffe94176a02deb254ca69963</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>sys_user</value>
+        <variable display_value="Table">ff06ab840f20101091d0f00c97767e6d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>f3e2b7a16f7b435d9cfd85e01ca5cd5d</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>dfd9e321cbcd40beaff10ac0ca89b4dc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value/>
+        <variable display_value="Groups">b27b2b29ff6033008d3f5d9ad53bf164</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_atf_input_variable_d9bc5f21ff6033008d3f5d9ad53bf12d^id=f3e2b7a16f7b435d9cfd85e01ca5cd5d"/>
+</record_update>

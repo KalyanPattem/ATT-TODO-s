@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_atf_step">
+    <sys_atf_step action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <callable_outputs/>
+        <copied_from/>
+        <description/>
+        <display_name>Record Update</display_name>
+        <inputs/>
+        <inputs/>
+        <mugshots_cache_json/>
+        <notes/>
+        <order>3</order>
+        <step_config display_value="Record Update">17a72288df60220062fe6c7a4df26397</step_config>
+        <sys_class_name>sys_atf_step</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 01:46:12</sys_created_on>
+        <sys_id>93c2d215922c4453986e65c1f7b19720</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Record Update</sys_name>
+        <sys_package display_value="ATT To Do's" source="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="ATT To Do's">76f26c602b5e07102248f2324291bf64</sys_scope>
+        <sys_update_name>sys_atf_step_93c2d215922c4453986e65c1f7b19720</sys_update_name>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 01:46:12</sys_updated_on>
+        <table>x_snc_att_to_dos_todo</table>
+        <test display_value="ATT To Dos - Update To Do Record">7fd677091b31406389a32c69dc827909</test>
+        <timeout/>
+        <warning_message/>
+    </sys_atf_step>
+    <sys_variable_value action="delete_multiple" query="document_key=93c2d215922c4453986e65c1f7b19720"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>93c2d215922c4453986e65c1f7b19720</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>01cc597e061b47738b224b5dff8a2bc9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Enforce security">46dbcb535320220002c6435723dc3409</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>93c2d215922c4453986e65c1f7b19720</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>6d82c96740964373a88c9ce55fc340d5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>record_successfully_updated</value>
+        <variable display_value="Assert type">334b7bb7675003007ba405225685ef72</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>93c2d215922c4453986e65c1f7b19720</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>b75fd9da4742441381d25bbf9f812e97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>{{step['4b7d8a6062e34a5793c5256da38c438d'].record_id}}</value>
+        <variable display_value="Record">501c8f535320220002c6435723dc34da</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>93c2d215922c4453986e65c1f7b19720</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>c2434af236d841dd8794be41c5eaa0a5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>status=in_progress^priority=high^EQ</value>
+        <variable display_value="Field values">bc4c43935320220002c6435723dc34a2</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_atf_step</document>
+        <document_key>93c2d215922c4453986e65c1f7b19720</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>f9f60d119e564203ac7818044d8380a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <value>x_snc_att_to_dos_todo</value>
+        <variable display_value="Table">53fb0f535320220002c6435723dc34ec</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=93c2d215922c4453986e65c1f7b19720"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>record_id</field>
+        <id>93c2d215922c4453986e65c1f7b19720</id>
+        <sys_created_by>kalyan.pattem</sys_created_by>
+        <sys_created_on>2026-07-22 02:10:02</sys_created_on>
+        <sys_id>515efd169ac7446cb6097ab771beb42f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>kalyan.pattem</sys_updated_by>
+        <sys_updated_on>2026-07-22 02:10:02</sys_updated_on>
+        <table>var__m_atf_input_variable_17a72288df60220062fe6c7a4df26397</table>
+        <value>{{step['4b7d8a6062e34a5793c5256da38c438d'].record_id}}</value>
+    </sys_element_mapping>
+</record_update>
