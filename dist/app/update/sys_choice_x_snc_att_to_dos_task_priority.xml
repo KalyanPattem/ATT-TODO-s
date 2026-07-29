@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_choice_set table="x_snc_att_to_dos_task" field="priority">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>0bd4d68975904db1b68227e999fd2b95</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>priority</element>
+      <label>Critical</label>
+      <value>critical</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>da50523f344d464fba2195f753efd233</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>priority</element>
+      <label>High</label>
+      <value>high</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>d0cb17826bb54888b27f02d8d658d9cc</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>priority</element>
+      <label>Medium</label>
+      <value>medium</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>08dbbb816ffa40749092b05704ace984</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>priority</element>
+      <label>Low</label>
+      <value>low</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>30b8cf8161eb42ddba2cb709913fede2</sys_id>
+      <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+      <name>x_snc_att_to_dos_task</name>
+      <element>priority</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

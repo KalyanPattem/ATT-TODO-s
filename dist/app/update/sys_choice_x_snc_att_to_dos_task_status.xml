@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_choice_set table="x_snc_att_to_dos_task" field="status">
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>d5c88e0fb88e4308a4b9ba99a1ad43e6</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>status</element>
+      <label>Open</label>
+      <value>open</value>
+      <sequence>0</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>e0dfa6075d5f4ebab93f0fc6c9bce732</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>status</element>
+      <label>In Progress</label>
+      <value>in_progress</value>
+      <sequence>1</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>51e0425c346c4bdd8fcb57b1f4c9adc4</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>status</element>
+      <label>Completed</label>
+      <value>completed</value>
+      <sequence>2</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice action="INSERT_OR_UPDATE">
+      <sys_id>7f8b8a95ecdf4dc3a7473234d3c2e485</sys_id>
+      <name>x_snc_att_to_dos_task</name>
+      <element>status</element>
+      <label>Cancelled</label>
+      <value>cancelled</value>
+      <sequence>3</sequence>
+      <inactive>false</inactive>
+      <inactive_on_update>false</inactive_on_update>
+      <language>en</language>
+    </sys_choice>
+    <sys_choice_set action="INSERT_OR_UPDATE">
+      <sys_id>9764848d315c4edcbdd6a80edb5c440a</sys_id>
+      <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+      <name>x_snc_att_to_dos_task</name>
+      <element>status</element>
+    </sys_choice_set>
+  </sys_choice_set>
+</record_update>

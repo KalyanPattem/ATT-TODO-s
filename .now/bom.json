@@ -1,0 +1,42 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.6.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "serialNumber": "urn:uuid:976c2a9e-caa4-48f5-b839-703ebd254213",
+  "metadata": {
+    "timestamp": "2026-07-22T02:23:11.415Z",
+    "tools": {
+      "components": [
+        {
+          "type": "library",
+          "name": "sdk-build-plugins",
+          "group": "@servicenow",
+          "version": "4.8.0",
+          "author": "ServiceNow"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "name": "x-snc-att-to-dos",
+      "version": "1.0.0",
+      "bom-ref": "pkg:servicenow/x-snc-att-to-dos@1.0.0?sys_scope_id=76f26c602b5e07102248f2324291bf64",
+      "description": "[BUILD AGENT GENERATED]:  An application for managing and tracking to-do tasks",
+      "licenses": [
+        {
+          "license": {
+            "name": "UNLICENSED"
+          }
+        }
+      ],
+      "purl": "pkg:servicenow/x-snc-att-to-dos@1.0.0?sys_scope_id=76f26c602b5e07102248f2324291bf64"
+    }
+  },
+  "components": [],
+  "dependencies": [
+    {
+      "ref": "pkg:servicenow/x-snc-att-to-dos@1.0.0?sys_scope_id=76f26c602b5e07102248f2324291bf64"
+    }
+  ]
+}

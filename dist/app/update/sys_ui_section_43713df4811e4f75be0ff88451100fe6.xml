@@ -1,0 +1,117 @@
+<?xml version="1.0"?>
+<record_update>
+  <sys_ui_section caption="General" section_id="43713df4811e4f75be0ff88451100fe6" sys_domain="global" table="x_snc_att_to_dos_task" view="">
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.begin_split</element>
+      <position>0</position>
+      <sys_id>aee33944d2be4548a0e43eb66ee920a1</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type>.begin_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>title</element>
+      <position>1</position>
+      <sys_id>b0e6084d77cc45cf879c7f6684206904</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>status</element>
+      <position>2</position>
+      <sys_id>e145e6a538ac4aa1a4b39c2a916e7cf0</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>assigned_to</element>
+      <position>3</position>
+      <sys_id>4ca78bf250264404a67c7c7755eef582</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>active</element>
+      <position>4</position>
+      <sys_id>65bd5709ec2f475b8cd5bc458d1133a1</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.split</element>
+      <position>5</position>
+      <sys_id>dc8cad816b744457acca98c12a64d6eb</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type>.split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>priority</element>
+      <position>6</position>
+      <sys_id>0e85aa60a1af48848090a314b938c94d</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>due_date</element>
+      <position>7</position>
+      <sys_id>c0f37275ba4d49f8b1dd201c8f5aa866</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>percent_complete</element>
+      <position>8</position>
+      <sys_id>30719d19cab044c8a9c6d44110bc4fe6</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>.end_split</element>
+      <position>9</position>
+      <sys_id>154252c4dc914aeda95ab7e78824b464</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type>.end_split</type>
+    </sys_ui_element>
+    <sys_ui_element action="INSERT_OR_UPDATE">
+      <element>description</element>
+      <position>10</position>
+      <sys_id>b66cae8e5d784dcaa91c11ec27d44251</sys_id>
+      <sys_ui_formatter/>
+      <sys_ui_section caption="General" display_value="General" name="x_snc_att_to_dos_task" sys_domain="global" view="Default view">43713df4811e4f75be0ff88451100fe6</sys_ui_section>
+      <sys_user/>
+      <type/>
+    </sys_ui_element>
+    <sys_ui_section action="INSERT_OR_UPDATE">
+      <caption>General</caption>
+      <header>false</header>
+      <name>x_snc_att_to_dos_task</name>
+      <roles/>
+      <sys_domain>global</sys_domain>
+      <sys_id>43713df4811e4f75be0ff88451100fe6</sys_id>
+      <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+      <sys_user/>
+      <title>false</title>
+      <view_name/>
+      <view name="NULL" display_value="Default view">Default view</view>
+    </sys_ui_section>
+  </sys_ui_section>
+</record_update>

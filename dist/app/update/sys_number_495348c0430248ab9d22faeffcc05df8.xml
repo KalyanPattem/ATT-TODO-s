@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<record_update table="sys_number">
+  <sys_number action="INSERT_OR_UPDATE">
+    <sys_id>495348c0430248ab9d22faeffcc05df8</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_number_495348c0430248ab9d22faeffcc05df8</sys_update_name>
+    <category>x_snc_att_to_dos_task</category>
+    <maximum_digits>7</maximum_digits>
+    <number>1000</number>
+    <prefix>TODO</prefix>
+  </sys_number>
+</record_update>

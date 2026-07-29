@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<record_update table="sys_user_role_contains">
+  <sys_user_role_contains action="INSERT_OR_UPDATE">
+    <sys_id>060b3699cc06486995f7fa21606da6a1</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_user_role_contains_060b3699cc06486995f7fa21606da6a1</sys_update_name>
+    <contains name="x_snc_att_to_dos.user">21d8351219f647a1978aa0f7a427fb1d</contains>
+    <role name="x_snc_att_to_dos.admin">0acc4b5324344b39957900b58b061bc1</role>
+  </sys_user_role_contains>
+</record_update>

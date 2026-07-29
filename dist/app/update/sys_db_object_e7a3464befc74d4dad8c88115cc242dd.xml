@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<record_update table="sys_db_object">
+  <sys_db_object action="INSERT_OR_UPDATE">
+    <sys_id>e7a3464befc74d4dad8c88115cc242dd</sys_id>
+    <sys_scope display_value="x_snc_att_to_dos">76f26c602b5e07102248f2324291bf64</sys_scope>
+    <sys_update_name>sys_db_object_e7a3464befc74d4dad8c88115cc242dd</sys_update_name>
+    <access>public</access>
+    <actions_access>false</actions_access>
+    <alter_access>false</alter_access>
+    <caller_access/>
+    <client_scripts_access>false</client_scripts_access>
+    <create_access>true</create_access>
+    <create_access_controls>false</create_access_controls>
+    <delete_access>true</delete_access>
+    <is_extendable>false</is_extendable>
+    <label>To Do Task</label>
+    <live_feed_enabled>false</live_feed_enabled>
+    <name>x_snc_att_to_dos_task</name>
+    <number_ref category="x_snc_att_to_dos_task" prefix="TODO">495348c0430248ab9d22faeffcc05df8</number_ref>
+    <read_access>true</read_access>
+    <scriptable_table>false</scriptable_table>
+    <super_class/>
+    <update_access>true</update_access>
+    <user_role/>
+    <ws_access>true</ws_access>
+  </sys_db_object>
+</record_update>

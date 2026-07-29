@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<database>
+  <element name="x_snc_att_to_dos_task" type="collection" label="To Do Task" is_extendable="false" text_index="false" read_only="false" audit="false" display="title" access="public" caller_access="0" ws_access="true" read_access="true" alter_access="false" create_access="true" update_access="true" delete_access="true" actions_access="false" client_scripts_access="false" scriptable_table="false" attributes="">
+    <element name="title" type="string" active="true" array="false" audit="false" unique="false" label="Title" max_length="200" mandatory="true" read_only="false" choice="0" display="true" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false"/>
+    <element name="description" type="string" active="true" array="false" audit="false" unique="false" label="Description" max_length="1000" mandatory="true" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false"/>
+    <element name="status" type="choice" active="true" array="false" audit="false" default_value="open" unique="false" label="Status" max_length="40" mandatory="false" read_only="false" choice="1" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false">
+      <choice>
+        <element value="open" label="Open" inactive="false" inactive_on_update="false" sequence="0"/>
+        <element value="in_progress" label="In Progress" inactive="false" inactive_on_update="false" sequence="1"/>
+        <element value="completed" label="Completed" inactive="false" inactive_on_update="false" sequence="2"/>
+        <element value="cancelled" label="Cancelled" inactive="false" inactive_on_update="false" sequence="3"/>
+      </choice>
+    </element>
+    <element name="priority" type="choice" active="true" array="false" audit="false" default_value="medium" unique="false" label="Priority" max_length="40" mandatory="false" read_only="false" choice="1" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false">
+      <choice>
+        <element value="critical" label="Critical" inactive="false" inactive_on_update="false" sequence="0"/>
+        <element value="high" label="High" inactive="false" inactive_on_update="false" sequence="1"/>
+        <element value="medium" label="Medium" inactive="false" inactive_on_update="false" sequence="2"/>
+        <element value="low" label="Low" inactive="false" inactive_on_update="false" sequence="3"/>
+      </choice>
+    </element>
+    <element name="due_date" type="glide_date" active="true" array="false" audit="false" unique="false" label="Due Date" max_length="40" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false"/>
+    <element name="assigned_to" type="reference" active="true" array="false" audit="false" unique="false" label="Assigned To" max_length="32" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false" reference="sys_user"/>
+    <element name="active" type="boolean" active="true" array="false" audit="false" default_value="true" unique="false" label="Active" max_length="40" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false"/>
+    <element name="percent_complete" type="integer" active="true" array="false" audit="false" default_value="0" unique="false" label="Percent Complete" max_length="40" mandatory="false" read_only="false" choice="0" display="false" function_field="false" attributes="" spell_check="false" xml_view="false" table_reference="false" text_index="false" element_reference="false" primary="false"/>
+  </element>
+</database>
